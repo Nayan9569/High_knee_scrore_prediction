@@ -1,0 +1,4 @@
+ID,Name,Video_path,Total_Lap,%MIN_side_lean,%MAX_side_lean,MIN_vertical_angle,MAX_vertical_angle,Left_knee_height_data,Right_knee_height_data,Arm-Leg_coordination,Pace,Rhythm,Score_20,Category
+DC1111,Nayan,img-5610-0q6jn2tf_fZX3eQZg.mov,6,0.01,2.55,7,18,"[0, 1, 4, 29, 3]","[0, 1, 9, 22, 4]",7,30.48881748707005,1.7964672070455872,2,Poor
+DC0001,Nayan,data/img-5610-0q6jn2tf_fZX3eQZg.mov,3,0.03,2.35,7,18,"[0, 0, 1, 5, 2]","[0, 0, 3, 3, 3]",2,47.498891242164284,0.4465809239027311,2,Poor
+DC1111,AAAAA,data/img-5610-0q6jn2tf_fZX3eQZg.mov,0,0.03,1.82,8,14,"[0, 0, 1, 0, 0]","[0, 0, 1, 1, 0]",0,13.104731259741328,1.9423809051513672,2,Poor
