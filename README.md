@@ -1,1 +1,0 @@
-# High_knee_scrore_prediction
